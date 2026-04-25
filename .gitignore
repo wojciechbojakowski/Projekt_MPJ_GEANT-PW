@@ -1,0 +1,13 @@
+# Ignoruj folder budowania i plik wykonywalny
+/build/
+TestEm2
+
+# Ignoruj ogromne ilości danych surowych
+*.csv
+/results/raw_data/*.csv
+
+# Ignoruj pliki tymczasowe Pythona
+__pycache__/
+*.pyc
+
+*.mac
