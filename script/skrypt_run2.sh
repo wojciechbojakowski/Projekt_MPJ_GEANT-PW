@@ -1,9 +1,9 @@
 #!/bin/bash
 
 # --- USTAW SWOJE PARAMETRY ---
-ENERGIA="10"
-ZDARZENIA=12000
-GRUBOSCI=("0.5" "1" "2" "5" "10")  
+ENERGIA="100"
+ZDARZENIA=5000
+GRUBOSCI=("5" "10" "20" "50" "100")  
 MATERIALY=("G4_W" "G4_Cu" "G4_Al")
 
 # =====================================================================
